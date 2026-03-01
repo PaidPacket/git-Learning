@@ -50,6 +50,12 @@ public class StudentResultSystem {
 		stud[1] = obj2;
 		stud[2] = obj3;
 
+		for(Student s : stud) {
+			System.out.println("Name: " + s.getName());
+			System.out.println("Highest marks obtained: " + s.getHighestMarks());
+			System.out.println("Avg marks obtained: " + s.getAvg());
+		}
+
 					
 		
 	}
