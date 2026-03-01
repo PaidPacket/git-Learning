@@ -13,28 +13,25 @@ class Student {
 
 	public String getName() {
 		return name;
-		
 	}
 
-	public void getHighestMarks() {
-		int highestMark = 0;
+	public int getHighestMarks() {
+		int highestMark = marks[0];
 		for(int m : marks) {
 			if(m > highestMark) {
 				highestMark = m;
 			}
 		}
-		
-		System.out.println("Highest marks obtained is: " + highestMark);
+		return highestMark;
 	}
 
-	public void getAvg() {
+	public int getAvg() {
 		int totalMarks = 0;
 		for(int m : marks) {
 			totalMarks = totalMarks + m;
 		}
 		int marksAvg = totalMarks/marks.length;
-		
-		System.out.println("Average mark obtained is: " + marksAvg);
+		return marksAvg;
 	}
 }
 
@@ -53,9 +50,7 @@ public class StudentResultSystem {
 		stud[1] = obj2;
 		stud[2] = obj3;
 
-		for(Student s : stud) {
-			System.out.println("Name: " + s.getName);
-			
-		}
+					
+		
 	}
 }
